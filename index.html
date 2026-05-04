@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Student Task Manager</h1>
+  <p>adding assignment ,making tasks easier to manage </p>
+</header>
+
+<main>
+
+
+  <section>
+    <h2>Add Task</h2>
+    <form id="form">
+      <input id="name" type="text" placeholder="Task Name" required>
+
+      <select id="subject" required>
+        <option value="">Subject</option>
+        <option>Math</option>
+        <option>CS</option>
+        <option>English</option>
+        <option>Science</option>
+      </select>
+
+      <input id="date" type="date" required>
+
+      <button>Add Task</button>
+    </form>
+  </section>
+
+  <section class="actions">
+    <select id="filter">
+      <option value="all">All Subjects</option>
+      <option>Math</option>
+      <option>CS</option>
+      <option>English</option>
+      <option>Science</option>
+    </select>
+
+    <button id="sort">Sort by Date</button>
+  </section>
+
+  <section>
+    <h2>Task List</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Subject</th>
+          <th>Due Date</th>
+        </tr>
+      </thead>
+      <tbody id="list"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>API Data</h2>
+    <ul id="api"></ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>Student Task Manager 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
